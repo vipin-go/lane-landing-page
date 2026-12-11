@@ -2,12 +2,8 @@
   "schemaVersion": 2,
   "language": "hu",
   "regionKey": null,
-  "sourceRevision": "1f3fedfdfbd27a4a4ebdc77f57b8583d79eec51060922b68e489a02a8e1a0b9a",
+  "sourceRevision": "931c07743e944800e3f285babc2b5ef4b82c0a2825c3b20487778e0e2a966220",
   "landingPage": {
-    "capabilityPreview": {
-      "enabled": true,
-      "commandId": "find-connections"
-    },
     "headline": "Találja meg a bevált kapcsolódási mintákat, majd a hozzájuk illő embereket és cégeket.",
     "subheadline": "A Lane elemzi egy nyilvános forrást, összehasonlítható entitásokat talál, ellenőrzi kapcsolataikat, és segít az alapítóknak és a befektetőknek bizonyítékokkal alátámasztott összefüggések felfedezésében.",
     "ctaLabel": "Csevegés Lane",
@@ -482,15 +478,15 @@
       "disclaimer": "A tervbecslés elkülönül a mért ROI-tól. Mért hozamot csak elfogadott eredmény és összevethető, rögzített költség támaszt alá.",
       "currency": "EUR",
       "currencyCopy": {
-        "native": "Amounts in {currency}.",
-        "loading": "Checking the local currency. Amounts remain in {currency} until a rate is available.",
-        "unavailable": "A current local exchange rate is unavailable. Amounts remain in {currency}.",
-        "converted": "Amounts converted from {base} to {currency} using the reference rate dated {date}.",
+        "native": "Összeg: {currency}.",
+        "loading": "Helyi pénznem ellenőrzése. Az összegek {currency} pénznemben maradnak, amíg nincs árfolyam.",
+        "unavailable": "Nincs aktuális helyi árfolyam. Az összegek {currency} pénznemben maradnak.",
+        "converted": "Átváltás {base} pénznemről {currency} pénznemre a {date} napi referenciaárfolyamon.",
         "basis": "A valutaváltás nem helyi költségkutatás. Adja meg saját helyi költségeit és hozzájárulási feltételezéseit. A nyelvi változtatások nem változtatják meg az összegeket."
       },
       "costCopy": {
         "breakdown": "Hogyan épül fel az all-in AI költség",
-        "perUnit": "{amount} per work unit (average)",
+        "perUnit": "{amount} munkánként (átlagosan)",
         "budgetOnly": "Ez az Ön teljes költségkerete. Váltson a Költségbontásra a tételes tételhez; nem feltételeztek szétválást.",
         "benefitNotice": "Modellezett juttatások, nem díjak. Az áthúzott összegek olyan kiadások, amelyeket el kell kerülni, nem pedig kedvezmények a mesterséges intelligencia számlájára.",
         "remainder": "Other included operating costs",
@@ -966,6 +962,290 @@
           }
         ]
       }
+    },
+    "platform": {
+      "kicker": "A lámpáscsapat",
+      "heading": "Kis létszámú szakértők. Jobb bemutatkozás.",
+      "body": "Hat lámpás segít a kutatásban, összefoglalókban, listákban, piszkozatokban, találkozókban és utánkövetésben. Te választod az eszközöket, és te döntesz a kapcsolatfelvételről, a naptárról és a megosztásról.",
+      "narrative": [
+        "Értékes kapcsolat nyilvános bizonyítékokkal kezdődik,",
+        "Engedélyezett hátteret ad hozzá",
+        "csak a kiválasztottakat tartja meg,",
+        "ellenőrzésre előkészíti a bemutatást,",
+        "közös időpontot talál,",
+        "és megteszi az Ön által jóváhagyott következő lépést.",
+        "Kapcsolatai és végső döntései az Ön kezében maradnak."
+      ],
+      "items": [
+        {
+          "title": "Beacon · Nyilvános, igazolt kapcsolatok",
+          "body": "Az Exa nyilvános cégekről, befektetőkről és profilokról kutat. A források és a bizonytalanság látható. Jelölt mentése előtt ellenőrizd az adatokat. A megtalálás nem jogosít kapcsolatfelvételre.",
+          "image": "/assets/studio-agents/lanterns/beacon.webp",
+          "alt": "Beacon, barátságos, meleg aranymustár színű lámpásszakértő",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 471,
+                "y": 712,
+                "rx": 59,
+                "ry": 66
+              },
+              {
+                "x": 766.5,
+                "y": 712,
+                "rx": 58.5,
+                "ry": 66
+              }
+            ]
+          }
+        },
+        {
+          "title": "Prism · Kontextusra épülő tájékoztató",
+          "body": "A pontos résztvevőknek készülő összefoglaló csak az általad engedélyezett Gmail- és Google Calendar-adatokból dolgozik. A privát levelezés privát marad. Egy ember ellenőrzi, mi osztható meg.",
+          "image": "/assets/studio-agents/lanterns/prism.webp",
+          "alt": "Prism, barátságos, lágy, poros korallvörös lámpásszakértő",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 470.5,
+                "y": 741.5,
+                "rx": 60.5,
+                "ry": 69.5
+              },
+              {
+                "x": 771.5,
+                "y": 741.5,
+                "rx": 60.5,
+                "ry": 69.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Link · Az Ön szűkített listája",
+          "body": "Az Exa nyilvános adatai alapján vesd össze a jelölteket a megerősített alapítói, befektetői vagy társalapítói feltételekkel. Lane csak a választásaidat menti. A lista nem jelent beleegyezést a bemutatásba.",
+          "image": "/assets/studio-agents/lanterns/link.webp",
+          "alt": "Link, barátságos, visszafogott türkiz lámpásszakértő",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 474.5,
+                "y": 730,
+                "rx": 54.5,
+                "ry": 61
+              },
+              {
+                "x": 759.5,
+                "y": 730,
+                "rx": 54.5,
+                "ry": 61
+              }
+            ]
+          }
+        },
+        {
+          "title": "Spark · Bemutatkozás ellenőrzésre",
+          "body": "A csatlakoztatott Gmail-fiókban bemutatkozó vagy megkereső üzenet készül. Ellenőrizd a címzettet és a pontos szöveget. Küldés csak a szükséges jóváhagyással történhet. Bizonytalan küldést nem próbál újra automatikusan.",
+          "image": "/assets/studio-agents/lanterns/spark.webp",
+          "alt": "Spark, barátságos, lágy levendulalila lámpásszakértő",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 468,
+                "y": 727.5,
+                "rx": 59,
+                "ry": 63.5
+              },
+              {
+                "x": 769,
+                "y": 727.5,
+                "rx": 59,
+                "ry": 63.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Tempo · Közösen egyeztetett találkozó",
+          "body": "Az engedélyezett Google Calendar-elérhetőség alapján, a megerősített időzónában javasolj időpontot. Meghívó előtt mindkét fél beleegyezése kell. A naptárhozzáférés nem engedélyez foglalást vagy részvételt.",
+          "image": "/assets/studio-agents/lanterns/tempo.webp",
+          "alt": "Tempo, barátságos, visszafogott égkék lámpásszakértő",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 456.5,
+                "y": 710.5,
+                "rx": 61.5,
+                "ry": 69.5
+              },
+              {
+                "x": 769.5,
+                "y": 710.5,
+                "rx": 61.5,
+                "ry": 69.5
+              }
+            ]
+          }
+        },
+        {
+          "title": "Ember · Felelős utánkövetés",
+          "body": "Tartsa együtt az ellenőrzött jegyzeteket és a következő lépéseket. Beállított csapatnál a Recall beleegyezéssel rögzít, a Notion jóváhagyott jegyzeteket tárol. Csak megerősített kapcsolatfelvételi frissítést naplózzon; az emlékeztető nem jogosít fel kapcsolatfelvételre.",
+          "image": "/assets/studio-agents/lanterns/ember.webp",
+          "alt": "Ember, barátságos, lágy zsályazöld lámpásszakértő",
+          "mascotEyes": {
+            "width": 1254,
+            "height": 1254,
+            "eyes": [
+              {
+                "x": 465.5,
+                "y": 711.5,
+                "rx": 60.5,
+                "ry": 70.5
+              },
+              {
+                "x": 772.5,
+                "y": 711.5,
+                "rx": 60.5,
+                "ry": 70.5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "howItWorks": {
+      "kicker": "Így segít a csapat",
+      "heading": "Hasznos jelzéstől a megfontolt következő lépésig.",
+      "agentsLabel": "Lámpásszakértők",
+      "applicationsLabel": "Opcionális csatlakozók",
+      "steps": [
+        {
+          "icon": "search",
+          "title": "Beacon · Nyilvános, igazolt kapcsolatok",
+          "body": "Az Exa nyilvános cégekről, befektetőkről és profilokról kutat. A források és a bizonytalanság látható. Jelölt mentése előtt ellenőrizd az adatokat. A megtalálás nem jogosít kapcsolatfelvételre.",
+          "agents": [
+            {
+              "name": "Beacon",
+              "image": "/assets/studio-agents/lanterns/beacon.webp",
+              "task": "Nyilvános, igazolt kapcsolatok",
+              "apps": [
+                {
+                  "name": "Exa",
+                  "image": "/assets/connector-apps/exa.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "lightbulb",
+          "title": "Prism · Kontextusra épülő tájékoztató",
+          "body": "A pontos résztvevőknek készülő összefoglaló csak az általad engedélyezett Gmail- és Google Calendar-adatokból dolgozik. A privát levelezés privát marad. Egy ember ellenőrzi, mi osztható meg.",
+          "agents": [
+            {
+              "name": "Prism",
+              "image": "/assets/studio-agents/lanterns/prism.webp",
+              "task": "Kontextusra épülő tájékoztató",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                },
+                {
+                  "name": "Google Calendar",
+                  "image": "/assets/domain-integrations/google-calendar.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "users",
+          "title": "Link · Az Ön szűkített listája",
+          "body": "Az Exa nyilvános adatai alapján vesd össze a jelölteket a megerősített alapítói, befektetői vagy társalapítói feltételekkel. Lane csak a választásaidat menti. A lista nem jelent beleegyezést a bemutatásba.",
+          "agents": [
+            {
+              "name": "Link",
+              "image": "/assets/studio-agents/lanterns/link.webp",
+              "task": "Az Ön szűkített listája",
+              "apps": [
+                {
+                  "name": "Exa",
+                  "image": "/assets/connector-apps/exa.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "envelope",
+          "title": "Spark · Bemutatkozás ellenőrzésre",
+          "body": "A csatlakoztatott Gmail-fiókban bemutatkozó vagy megkereső üzenet készül. Ellenőrizd a címzettet és a pontos szöveget. Küldés csak a szükséges jóváhagyással történhet. Bizonytalan küldést nem próbál újra automatikusan.",
+          "agents": [
+            {
+              "name": "Spark",
+              "image": "/assets/studio-agents/lanterns/spark.webp",
+              "task": "Bemutatkozás ellenőrzésre",
+              "apps": [
+                {
+                  "name": "Gmail",
+                  "image": "/assets/domain-integrations/gmail.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "calendar",
+          "title": "Tempo · Közösen egyeztetett találkozó",
+          "body": "Az engedélyezett Google Calendar-elérhetőség alapján, a megerősített időzónában javasolj időpontot. Meghívó előtt mindkét fél beleegyezése kell. A naptárhozzáférés nem engedélyez foglalást vagy részvételt.",
+          "agents": [
+            {
+              "name": "Tempo",
+              "image": "/assets/studio-agents/lanterns/tempo.webp",
+              "task": "Közösen egyeztetett találkozó",
+              "apps": [
+                {
+                  "name": "Google Calendar",
+                  "image": "/assets/domain-integrations/google-calendar.svg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "check",
+          "title": "Ember · Felelős utánkövetés",
+          "body": "Tartsa együtt az ellenőrzött jegyzeteket és a következő lépéseket. Beállított csapatnál a Recall beleegyezéssel rögzít, a Notion jóváhagyott jegyzeteket tárol. Csak megerősített kapcsolatfelvételi frissítést naplózzon; az emlékeztető nem jogosít fel kapcsolatfelvételre.",
+          "agents": [
+            {
+              "name": "Ember",
+              "image": "/assets/studio-agents/lanterns/ember.webp",
+              "task": "Felelős utánkövetés",
+              "apps": [
+                {
+                  "name": "Recall",
+                  "image": "/assets/connector-apps/recallai.png"
+                },
+                {
+                  "name": "Notion",
+                  "image": "/assets/domain-integrations/notion.svg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
   "translationIndex": [
@@ -2878,6 +3158,42 @@
         "landingPage",
         "roiCalculator",
         "currencyCopy",
+        "native"
+      ],
+      "sourceHash": "cd2604270cd9656f4abdccbee7bf11038b88a1ae5a8657f9933a807fdcdff8bf"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "loading"
+      ],
+      "sourceHash": "efc980d9dce429c644a6dce658df91cdacbff328ea38504d8ce80bfe9b76b32d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "unavailable"
+      ],
+      "sourceHash": "b01a152edb76137a0a16fe29cc942fa282d98fbdc4123b830397f9fde7f85095"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
+        "converted"
+      ],
+      "sourceHash": "450c38574200c1402496596e9f8177d31fd0e64cf58d9468c350eb3ba2c60d10"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "currencyCopy",
         "basis"
       ],
       "sourceHash": "17cc8491fcdfe8ddd4f8dec6a3859229ecacffb562b383e1283f1c0be0019806"
@@ -2890,6 +3206,15 @@
         "breakdown"
       ],
       "sourceHash": "895373aa73d1d5e90f508f353e090c0f393107e6048b39988897eb9bfbbe1bb1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "roiCalculator",
+        "costCopy",
+        "perUnit"
+      ],
+      "sourceHash": "33a7392ed7a854ce80cfe00cf67970a5e6cf1ee5b928d58568c72903f5def993"
     },
     {
       "path": [
@@ -5420,7 +5745,682 @@
         "ctaLabel"
       ],
       "sourceHash": "6e5fe4ca7c07142fa81eef400c342dea7f8ba0422aa331c3880e6604db8d52a7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "kicker"
+      ],
+      "sourceHash": "19c9a6c489441274528b316c62088a67ed5a4d01b04d31a9a94ee4731f3144f6"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "heading"
+      ],
+      "sourceHash": "80f31e7566aac5c8cdbfa1f5eb6e7d8f2a208d488c0250ec5c906a1c5dabe404"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "body"
+      ],
+      "sourceHash": "b36eec5f32582dc9d13c0653353d8fabf959ea6f047c33e1d9ea39540b9e6b3a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        0
+      ],
+      "sourceHash": "36f14733b315bb79f72826ac5b3e10b0fd474b8e162525abd1ee96b98d458291"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        1
+      ],
+      "sourceHash": "853cfb6b41051ae1ac74cc2854a0b35014a2d9ac3b46b4fb379f31c1de17e40e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        2
+      ],
+      "sourceHash": "e1c097f05555b97c4ea6721d090147e5a9b18b8d14af61931ee36a8234746dbc"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        3
+      ],
+      "sourceHash": "6d2287e6183b0f45ec21dc8feed8f8afcd0bec699cbbbadbeb4a9d072112eb24"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        4
+      ],
+      "sourceHash": "f0441d589eb173e53722e9f0e1e06853690cb91f90462a1f65c2c2940330eb26"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        5
+      ],
+      "sourceHash": "ac06b75b8afc98595e42990861f2bd9fb59ae0803be59688c05cd6a6c01ce267"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "narrative",
+        6
+      ],
+      "sourceHash": "d03de8be62efbca7ef08904fcf9fc10be4eedb72b24f14609fe2f4169e77652d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "title"
+      ],
+      "sourceHash": "767ca9f84868b4a909277e6cc2dad021464923ac05fa1b6c1346e935a88a14da"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "body"
+      ],
+      "sourceHash": "54dbfbc0169b7f09045bc5187d4dd0cbd0b1138159ff4746b06c87c948682a72"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        0,
+        "alt"
+      ],
+      "sourceHash": "c9c62cd203ea1b6abc275ef64c62967c5a37dba7cfd0f103b615226a8fdedc83"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "title"
+      ],
+      "sourceHash": "8e219a8f2cce7ba96284dc146063d071025433bb3bb319a73e7da81b51f4c282"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "body"
+      ],
+      "sourceHash": "dc23cbac689260b61df0cd971e4736468584ec78a4af3508d1222dab7356d70d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        1,
+        "alt"
+      ],
+      "sourceHash": "1e9624493f9a3256921c854137dde6df1498ce013ce93c1cac26c2c70cff06d1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "title"
+      ],
+      "sourceHash": "979a0bb7e89ecfaf094acd2b3387c917e516fd93bc35064ab2e529a35d04560f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "body"
+      ],
+      "sourceHash": "45ca1c9c3aa0ebe28a4227186feac976a7849eafc9668ede4b7b77ceeaee2ac1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        2,
+        "alt"
+      ],
+      "sourceHash": "358dea8c6ab5a9762852a78dac52c7b2a1b84e9edef7ffdaca5e07afa8ebf52f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "title"
+      ],
+      "sourceHash": "586ba87b3ea20cbf1b9698a6196fbd0d96cedc5322a49d7c679d56736a6099f2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "body"
+      ],
+      "sourceHash": "6ef4697b75a19a9e1b445d9e2ec8f407d8c2beec0d7a4b21cef3dd7d8eed2aaa"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        3,
+        "alt"
+      ],
+      "sourceHash": "2c310d7200ee55104203512a6899696de6cb93c4d95536b749a9f1ce9e2b22d5"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "title"
+      ],
+      "sourceHash": "4a6d9781484368c6b140f4c6a756c7f842b897ac8b45081361480428eb61bb6e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "body"
+      ],
+      "sourceHash": "4aae37b98882d3630a8b6b9c4a7968bfbc31f356eecd4f2213c78be901901a1b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        4,
+        "alt"
+      ],
+      "sourceHash": "2ec5accc5cef0c321f04457ce80e400eec135a00d7224b643719f2dcef13b748"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "title"
+      ],
+      "sourceHash": "74142e4a195ce48be1a6033253e600fccb385186543904613a4c30f4877092fc"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "body"
+      ],
+      "sourceHash": "61c2eea2f7fe4767bb972f4d9090008b9112ebdc337f3d7a60c6873ad6ba0719"
+    },
+    {
+      "path": [
+        "landingPage",
+        "platform",
+        "items",
+        5,
+        "alt"
+      ],
+      "sourceHash": "f265e1f67e8b49107ff1948062fa7f33ed0443db286c5566cc0c8bb29e58bc3a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "kicker"
+      ],
+      "sourceHash": "383365fe9da51d0df0abc0404522c01b93f912cfcd1451bd2961552b84263b49"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "heading"
+      ],
+      "sourceHash": "b85bf8cef2201fccfce9396123154606aac36a5fbfedb62ede41fb47d9232b4b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "agentsLabel"
+      ],
+      "sourceHash": "518fb160fa07cd145ef96f464ce9bf463a4619bd2d03ef4790e84b4acca5786f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "applicationsLabel"
+      ],
+      "sourceHash": "6ac9a69f50a3bb969db578d5874f076ca7de6111f4b7972bf1f2561d4f765d4e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "title"
+      ],
+      "sourceHash": "767ca9f84868b4a909277e6cc2dad021464923ac05fa1b6c1346e935a88a14da"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "body"
+      ],
+      "sourceHash": "54dbfbc0169b7f09045bc5187d4dd0cbd0b1138159ff4746b06c87c948682a72"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "c0973e9afb7dacf07ec29ee321072f4f8cdbec6aab6245ef6a37e3e381451d1e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "cbdde1df2bcecd759064419c98e1dad4c1bf1cb105008ded6a9b1ccbe5956804"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        0,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "9e2fea6e3b9a5ac5c5e7a6403550f3bcbb9fe336c1aa5147ec7877dcc2d40e35"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "title"
+      ],
+      "sourceHash": "8e219a8f2cce7ba96284dc146063d071025433bb3bb319a73e7da81b51f4c282"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "body"
+      ],
+      "sourceHash": "dc23cbac689260b61df0cd971e4736468584ec78a4af3508d1222dab7356d70d"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "ca67ec3e0ba3c06710459f5cf93fb2e801a30677e8f8c36256d7a487d4cf13f0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "ab0702c96665a92f95048ed2243ac6be141d6f282be1d2ca015d973a0c182f1a"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        1,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "b074310e911fb15960b2f2596400df34e3a5724811e6d316f1aeb110cf5aac1c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "title"
+      ],
+      "sourceHash": "979a0bb7e89ecfaf094acd2b3387c917e516fd93bc35064ab2e529a35d04560f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "body"
+      ],
+      "sourceHash": "45ca1c9c3aa0ebe28a4227186feac976a7849eafc9668ede4b7b77ceeaee2ac1"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "a6a32dbc5618ea39f6df5b0f9808e3588b19e00d5f6f96c69492e40386e5aeab"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "eb1c50068b998eadedd7a6334ce46a919d566fa19f299f040ddabea7ced043e0"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        2,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "9e2fea6e3b9a5ac5c5e7a6403550f3bcbb9fe336c1aa5147ec7877dcc2d40e35"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "title"
+      ],
+      "sourceHash": "586ba87b3ea20cbf1b9698a6196fbd0d96cedc5322a49d7c679d56736a6099f2"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "body"
+      ],
+      "sourceHash": "6ef4697b75a19a9e1b445d9e2ec8f407d8c2beec0d7a4b21cef3dd7d8eed2aaa"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "529bc3b07127ecb7e53a4dcf1991d9152c24537d919178022b2c42657f79a26b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "3815a03f9fc2a0deab28cd53a9c65e480e11fc5aef617b0fed4c63af7bfaede7"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        3,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "d19a15c70437ed6ea0e4bd1bce2cb335edaf30e47c44bb1b195937dda84ce65f"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "title"
+      ],
+      "sourceHash": "4a6d9781484368c6b140f4c6a756c7f842b897ac8b45081361480428eb61bb6e"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "body"
+      ],
+      "sourceHash": "4aae37b98882d3630a8b6b9c4a7968bfbc31f356eecd4f2213c78be901901a1b"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "214b5b846cf3925f87ea67310e74493e27d226b85e43eaa96c0a75a7a57b9c63"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "45a15d5f6d831b7108426c81848d606f4170f2e846b6ba0eb7dedd511c73d718"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        4,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "b074310e911fb15960b2f2596400df34e3a5724811e6d316f1aeb110cf5aac1c"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "title"
+      ],
+      "sourceHash": "74142e4a195ce48be1a6033253e600fccb385186543904613a4c30f4877092fc"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "body"
+      ],
+      "sourceHash": "61c2eea2f7fe4767bb972f4d9090008b9112ebdc337f3d7a60c6873ad6ba0719"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "name"
+      ],
+      "sourceHash": "cb1655db847dad4c82840dd4673a6af736cc3cc437db70c23f357ac82b47cc43"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "task"
+      ],
+      "sourceHash": "dce51136e4b36453b75944266bdb63f76bd48e4d8d04ecb924d8048bca399200"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "apps",
+        0,
+        "name"
+      ],
+      "sourceHash": "71e2046e4c01f20a72081a8dc83202405da38fa75c2e4549fbb51c9daddbe207"
+    },
+    {
+      "path": [
+        "landingPage",
+        "howItWorks",
+        "steps",
+        5,
+        "agents",
+        0,
+        "apps",
+        1,
+        "name"
+      ],
+      "sourceHash": "73bcfe98830b53a1cabd2fa68c6ba8819adcfb9b0566f7ed5d455582d47973ed"
     }
   ],
-  "generatedAt": "2026-10-13T14:19:32.040Z"
+  "generatedAt": "2026-12-11T23:24:06.246Z"
 }

@@ -1,0 +1,148 @@
+{
+  "generator": "built-in image_gen",
+  "backendVersion": "not exposed by tool",
+  "optimizedFormat": "WebP",
+  "width": 768,
+  "height": 768,
+  "alphaPreserved": true,
+  "characters": [
+    {
+      "id": "beacon",
+      "bytes": 54882,
+      "sha256": "659805b699f035137f6a8a90eda5242b5fb3126971e72fed90d91614738306e8",
+      "mascotEyes": {
+        "width": 1254,
+        "height": 1254,
+        "eyes": [
+          {
+            "x": 471,
+            "y": 712,
+            "rx": 59,
+            "ry": 66
+          },
+          {
+            "x": 766.5,
+            "y": 712,
+            "rx": 58.5,
+            "ry": 66
+          }
+        ]
+      }
+    },
+    {
+      "id": "prism",
+      "bytes": 54476,
+      "sha256": "ae7797d1804297a354e06f051bd51e88c0deece79e8c670f4487a8037d531aeb",
+      "mascotEyes": {
+        "width": 1254,
+        "height": 1254,
+        "eyes": [
+          {
+            "x": 470.5,
+            "y": 741.5,
+            "rx": 60.5,
+            "ry": 69.5
+          },
+          {
+            "x": 771.5,
+            "y": 741.5,
+            "rx": 60.5,
+            "ry": 69.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "link",
+      "bytes": 43810,
+      "sha256": "0333c5fe48adfcabd6279978660a07c09049cd375d4cf02350f34b074fbec269",
+      "mascotEyes": {
+        "width": 1254,
+        "height": 1254,
+        "eyes": [
+          {
+            "x": 474.5,
+            "y": 730,
+            "rx": 54.5,
+            "ry": 61
+          },
+          {
+            "x": 759.5,
+            "y": 730,
+            "rx": 54.5,
+            "ry": 61
+          }
+        ]
+      }
+    },
+    {
+      "id": "spark",
+      "bytes": 45260,
+      "sha256": "1387701f087f84c60c00334f1f4cdcccf49c6834ce332f02d1d53ffa4b3022b3",
+      "mascotEyes": {
+        "width": 1254,
+        "height": 1254,
+        "eyes": [
+          {
+            "x": 468,
+            "y": 727.5,
+            "rx": 59,
+            "ry": 63.5
+          },
+          {
+            "x": 769,
+            "y": 727.5,
+            "rx": 59,
+            "ry": 63.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "tempo",
+      "bytes": 51100,
+      "sha256": "34f463b1439342b86931f7c44134b1f93f0b1065fc9e787117efe4bcd75f7250",
+      "mascotEyes": {
+        "width": 1254,
+        "height": 1254,
+        "eyes": [
+          {
+            "x": 456.5,
+            "y": 710.5,
+            "rx": 61.5,
+            "ry": 69.5
+          },
+          {
+            "x": 769.5,
+            "y": 710.5,
+            "rx": 61.5,
+            "ry": 69.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "ember",
+      "bytes": 45182,
+      "sha256": "bd17051d889955daeb4ca5617784efee6730cd16fd39cca84091b32be11de2a4",
+      "mascotEyes": {
+        "width": 1254,
+        "height": 1254,
+        "eyes": [
+          {
+            "x": 465.5,
+            "y": 711.5,
+            "rx": 60.5,
+            "ry": 70.5
+          },
+          {
+            "x": 772.5,
+            "y": 711.5,
+            "rx": 60.5,
+            "ry": 70.5
+          }
+        ]
+      }
+    }
+  ]
+}
