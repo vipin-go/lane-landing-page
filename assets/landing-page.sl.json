@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "sl",
   "regionKey": null,
-  "sourceRevision": "931c07743e944800e3f285babc2b5ef4b82c0a2825c3b20487778e0e2a966220",
+  "sourceRevision": "24beb0b16dbfa0ad3a23e3fdb5035c5b7f05005ba39fd464f6150b7412d6207e",
   "landingPage": {
     "headline": "Poiščite preizkušene vzorce povezovanja, nato ljudi in podjetja, ki jim ustrezajo.",
     "subheadline": "Lane analizira en javni vir, najde primerljive entitete, preveri njihove odnose in pomaga ustanoviteljem in vlagateljem odkriti z dokazi podprte povezave.",
@@ -471,7 +471,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Cene in ROI",
       "subheading": "Izberite paket. Oglejte si napoved.",

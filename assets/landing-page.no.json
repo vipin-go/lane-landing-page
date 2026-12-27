@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "no",
   "regionKey": null,
-  "sourceRevision": "931c07743e944800e3f285babc2b5ef4b82c0a2825c3b20487778e0e2a966220",
+  "sourceRevision": "24beb0b16dbfa0ad3a23e3fdb5035c5b7f05005ba39fd464f6150b7412d6207e",
   "landingPage": {
     "headline": "Finn påviste tilknytningsmønstre, deretter personer og selskaper som passer dem.",
     "subheadline": "Lane analyserer én offentlig kilde, finner sammenlignbare enheter, verifiserer relasjonene deres og hjelper grunnleggere og investorer med å finne bevisstøttede forbindelser.",
@@ -471,7 +471,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Priser og ROI",
       "subheading": "Velg et abonnement. Se prognosen din.",

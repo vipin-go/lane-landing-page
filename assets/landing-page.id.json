@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "language": "id",
   "regionKey": null,
-  "sourceRevision": "931c07743e944800e3f285babc2b5ef4b82c0a2825c3b20487778e0e2a966220",
+  "sourceRevision": "24beb0b16dbfa0ad3a23e3fdb5035c5b7f05005ba39fd464f6150b7412d6207e",
   "landingPage": {
     "headline": "Temukan pola koneksi yang terbukti, lalu orang dan perusahaan yang sesuai dengan pola tersebut.",
     "subheadline": "Lane menganalisis satu sumber publik, menemukan entitas yang sebanding, memverifikasi hubungan mereka, dan membantu para pendiri dan investor menemukan hubungan yang didukung bukti.",
@@ -471,7 +471,7 @@
     },
     "roiCalculator": {
       "methodologyVersion": 2,
-      "enabled": true,
+      "enabled": false,
       "kicker": "Business impact",
       "heading": "Harga & ROI",
       "subheading": "Pilih paket. Lihat proyeksi Anda.",
